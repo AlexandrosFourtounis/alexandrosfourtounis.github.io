@@ -8,11 +8,5 @@ main:
   - title: "Publications"
     url: /publications/
 
-  - title: "Teaching"
-    url: /teaching/
-
-  - title: "Projects"
-    url: /portfolio/
-
   - title: "CV"
-    url: /cv/
+    url: /Alexandros_Fourtounis_CV.pdf
